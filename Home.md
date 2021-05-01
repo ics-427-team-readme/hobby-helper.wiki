@@ -1,1 +1,2 @@
-Welcome to the hobby-helper wiki!
+# Welcome to the Hobby Helper wiki!
+
