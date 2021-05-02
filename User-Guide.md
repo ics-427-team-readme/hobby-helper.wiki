@@ -36,3 +36,25 @@
 ![security](https://github.com/ics-427-team-readme/hobby-helper/blob/master/images/security.png)
 
 In the event a password is forgotten the user may enter their email address linked to their account. After this, they will receive their security question. After answering the question correctly the user will be able to change their password.
+
+# Copyright/Licensing
+MIT License
+
+Copyright (c) 2019
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (Hobby Helper), to deal
+in Hobby Helper without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of Hobby Helper, and to permit persons to whom Hobby Helper is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of Hobby Helper.
+
+HOBBY HELPER IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH HOBBY HELPER OR THE USE OR OTHER DEALINGS IN HOBBY HELPER.
