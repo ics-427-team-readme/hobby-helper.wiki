@@ -37,6 +37,9 @@
 
 In the event a password is forgotten the user may enter their email address linked to their account. After this, they will receive their security question. After answering the question correctly the user will be able to change their password.
 
+# Dislaimer/Caveats
+While the database for accounts has encryptions, all information is stored locally through the folders and meteor Mongos databases. Note that all changes are saved to the app for inputted information.
+
 # Copyright/Licensing
 MIT License
 
